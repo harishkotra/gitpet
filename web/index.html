@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#0b0e1a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>GitPet</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" width="320" height="200" aria-label="A cozy pixel room with your GitPet"></canvas>
+
+      <header id="hud">
+        <div class="hud-left">
+          <div class="chips">
+            <span id="mood-chip" class="chip">😐 neutral</span>
+            <span id="stage-chip" class="chip">egg</span>
+            <span id="day-chip" class="chip">day 1</span>
+          </div>
+          <div
+            class="xp"
+            id="xp-bar"
+            role="progressbar"
+            aria-label="Experience"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <div class="xp-fill" id="xp-fill"></div>
+            <span class="xp-label" id="xp-label">0 XP</span>
+          </div>
+        </div>
+        <div class="hud-right">
+          <span id="net-chip" class="chip net offline" title="Local gateway connection">offline</span>
+          <button id="btn-fullscreen" class="icon-btn" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button>
+          <button id="btn-mute" class="icon-btn" aria-label="Toggle sound" title="Sound">🔊</button>
+        </div>
+      </header>
+
+      <nav id="dock" class="dock" aria-label="GitPet controls">
+        <button data-dock="events" class="dock-btn"><span class="dock-icon">⚡</span><span>Setup</span></button>
+        <button data-dock="diary" class="dock-btn"><span class="dock-icon">📖</span><span>Diary</span></button>
+        <button data-dock="pet" class="dock-btn"><span class="dock-icon">🐾</span><span>Pet</span></button>
+        <button data-dock="intel" class="dock-btn"><span class="dock-icon">🧩</span><span>Play</span></button>
+      </nav>
+
+      <div id="hint" class="hint">tap the pet · tap the room · feed it your commits</div>
+      <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+      <section id="sheet" class="sheet" hidden aria-modal="true" role="dialog" aria-label="GitPet panel">
+        <div class="sheet-head">
+          <nav id="tabs" class="tabs" role="tablist">
+            <button data-tab="events" class="tab active" role="tab" aria-selected="true">Setup</button>
+            <button data-tab="diary" class="tab" role="tab" aria-selected="false">Diary</button>
+            <button data-tab="pet" class="tab" role="tab" aria-selected="false">Pet</button>
+            <button data-tab="intel" class="tab" role="tab" aria-selected="false">Play</button>
+          </nav>
+          <button id="sheet-close" class="icon-btn close" aria-label="Close panel">✕</button>
+        </div>
+        <div id="sheet-body" class="sheet-body"></div>
+      </section>
+
+      <section id="modal" class="modal" hidden aria-modal="true" role="dialog" aria-label="Achievement card">
+        <div class="modal-card">
+          <canvas id="card-canvas" width="480" height="300" aria-label="Shareable achievement card preview"></canvas>
+          <div class="modal-actions">
+            <button id="card-download" class="btn primary">Save PNG</button>
+            <button id="card-share" class="btn">Share</button>
+            <button id="card-close" class="btn ghost">Close</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="boot" class="boot">waking up…</div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "GitPet",
+  "short_name": "GitPet",
+  "description": "A cozy virtual pet that eats your commits.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#080a12",
+  "theme_color": "#0b0e1a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

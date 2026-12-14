@@ -1,0 +1,18 @@
+{
+  "name": "gitpet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Harish Kotra",
+  "description": "GitPet - a Tamagotchi for developers that lives off your code activity.",
+  "scripts": {
+    "start": "node gateway/server.js",
+    "gateway": "node gateway/server.js",
+    "demo": "node gateway/cli.js demo",
+    "poll": "node gateway/cli.js poll",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

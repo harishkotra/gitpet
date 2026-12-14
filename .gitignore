@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+android/local.properties
+
+# Runtime data (event log, saved GitHub config, downloaded models)
+gateway/data/
+gateway/models/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.tmp.*
+.cache/
+
+# Android build output
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Generated media and scratch output
+artifacts/
+frames/
+*.webm
+coverage/
+dist/
+
+# OS metadata
+.DS_Store
+._*
+.AppleDouble
+
+docs/
