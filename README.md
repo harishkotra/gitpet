@@ -6,6 +6,13 @@ A cozy, fullscreen virtual pet for a repurposed Meta Portal. It lives in a pixel
 
 > Launch hook: *I turned an abandoned Facebook Portal into a Tamagotchi that eats my code.*
 
+
+
+https://github.com/user-attachments/assets/5cf918eb-fca7-4f8b-a6fd-86227da1645a
+
+<img width="1280" height="800" alt="gitpet-demo-poster" src="https://github.com/user-attachments/assets/9f21fd48-be54-4b7d-b6f5-0ed886a5e9cc" />
+
+
 ---
 
 ## What you get
